@@ -1,3 +1,7 @@
 # Godot 4+ specific ignores
 .godot/
-/android/
+build/
+*.translation
+*.keystore
+export_credentials.cfg
+android/build/
